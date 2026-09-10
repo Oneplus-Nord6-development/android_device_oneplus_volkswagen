@@ -28,7 +28,7 @@ namespace_imports = [
 
 blob_fixups: blob_fixups_user_type = {
     (
-        'odm/bin/hw/vendor-oplus-hardware-touch-V2-service',
+        'odm/bin/hw/vendor-oplus-hardware-touch-V2-hbp5-service',
         'vendor/lib64/libcamxcoreutils.so',
         'vendor/lib64/libcamxods.so',
     ): blob_fixup()
@@ -38,8 +38,6 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(r'(fdSupport += )TRUE;', r'\1FALSE;'),
     'odm/etc/init/init.camera_process.rc': blob_fixup()
         .regex_replace('    delete_recursion', '    #delete_recursion'),
-    'odm/firmware/fastchg/23821/charging_hyper_mode_config.txt': blob_fixup()
-        .regex_replace(r"(PROJECT:=)23893", r"\g<1>23821"),
     'odm/lib64/soundfx/libOplusSpatializerAidl_DKY.so': blob_fixup()
         .add_needed('libbase.so'),
     'odm/lib64/libAlgoProcess.so': blob_fixup()
@@ -47,6 +45,8 @@ blob_fixups: blob_fixups_user_type = {
     (
         'odm/lib64/libAncHumanSegFigureFusion.so',
         'odm/lib64/libEIS.so',
+        'odm/lib64/libFaceBeautyJni.so',
+        'odm/lib64/libFaceDistortionCorrection.so',
         'odm/lib64/libHIS.so',
         'odm/lib64/libOPAlgoCamAiBeautyFaceRetouchCn.so',
         'odm/lib64/libOPAlgoCamAiUnifySkin.so',
