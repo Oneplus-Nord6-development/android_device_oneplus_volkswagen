@@ -27,4 +27,9 @@
     <!-- The radius of the enrollment progress bar, in dp -->
     <integer name="config_udfpsEnrollProgressBar" translatable="false">97</integer>
 
+    <!-- Bypass charging through the OPlus PLC charger node -->
+    <bool name="config_bypassChargeSupported">true</bool>
+
+    <!-- sysfs node exposed by the OPlus charger driver -->
+    <string name="config_bypassChargeSysfsPath" translatable="false">/sys/class/oplus_chg/common/plc</string>
 </resources>
