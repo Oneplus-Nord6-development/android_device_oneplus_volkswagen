@@ -78,9 +78,12 @@ $(call soong_config_set,OPLUS_LINEAGE_TOUCH_HAL,HTPR_ENABLE_VALUE,6)
 
 # Vibrator
 PRODUCT_PACKAGES += \
-    android.hardware.vibrator.service.oplus-livetap
+    vendor.qti.hardware.vibrator.service
 
-$(call soong_config_set,OPLUS_LINEAGE_VIBRATOR_HAL,LIVETAP_F0_CFLAG,-DLIVETAP_DEFAULT_F0=170)
+$(call soong_config_set_bool,qti_vibrator,use_effect_stream,true)
+$(call soong_config_set_bool,qti_vibrator,use_richtap_rtp,true)
+$(call soong_config_set,qti_vibrator,richtap_activate_node,oplus_activate)
+$(call soong_config_set,qti_vibrator,richtap_duration_node,oplus_duration)
 
 PRODUCT_COPY_FILES += \
     vendor/qcom/opensource/vibrator/excluded-input-devices.xml:$(TARGET_COPY_OUT_VENDOR)/etc/excluded-input-devices.xml
