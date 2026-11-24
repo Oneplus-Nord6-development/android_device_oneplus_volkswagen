@@ -38,7 +38,9 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(r'(fdSupport += )TRUE;', r'\1FALSE;'),
     'odm/etc/init/init.camera_process.rc': blob_fixup()
         .regex_replace('    delete_recursion', '    #delete_recursion'),
-    'odm/lib64/soundfx/libOplusSpatializerAidl_DKY.so': blob_fixup()
+    'odm/etc/media_profiles_V1_0.xml': blob_fixup()
+        .regex_replace('maxFrameRate="30"', 'maxFrameRate="60"'),
+    'odm/lib64/soundfx/libOplusSpatializerAidl.so': blob_fixup()
         .add_needed('libbase.so'),
     'odm/etc/mixer_paths.xml': blob_fixup()
         .regex_replace(r'(<path name="(?:speaker|handset)-mic(?:-isolation)?">(?:(?!</path>)[\s\S])*?<ctl name="ADC1 Volume" value=)"\d+"', r'\1"12"')
