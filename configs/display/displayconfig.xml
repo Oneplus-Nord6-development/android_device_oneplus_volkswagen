@@ -15,268 +15,264 @@
     <screenBrightnessMap>
         <point>
             <value>0.000000000</value>
-            <nits>1.976413</nits>
+            <nits>0.000000</nits>
         </point>
         <point>
-            <value>0.011811024</value>
-            <nits>2.270819</nits>
+            <value>0.000976801</value>
+            <nits>2.051000</nits>
         </point>
         <point>
-            <value>0.027559055</value>
-            <nits>2.754591</nits>
+            <value>0.017094017</value>
+            <nits>3.087000</nits>
         </point>
         <point>
-            <value>0.043307087</value>
-            <nits>3.341429</nits>
+            <value>0.033211233</value>
+            <nits>4.123000</nits>
         </point>
         <point>
-            <value>0.059055118</value>
-            <nits>4.053285</nits>
+            <value>0.049328449</value>
+            <nits>4.510000</nits>
         </point>
         <point>
-            <value>0.074803150</value>
-            <nits>4.916794</nits>
+            <value>0.065445665</value>
+            <nits>5.055000</nits>
         </point>
         <point>
-            <value>0.090551181</value>
-            <nits>5.964265</nits>
+            <value>0.081562882</value>
+            <nits>5.884000</nits>
         </point>
         <point>
-            <value>0.106299213</value>
-            <nits>7.234887</nits>
+            <value>0.097680098</value>
+            <nits>7.025000</nits>
         </point>
         <point>
-            <value>0.122047244</value>
-            <nits>8.776206</nits>
+            <value>0.113797314</value>
+            <nits>8.504000</nits>
         </point>
         <point>
-            <value>0.137795276</value>
-            <nits>10.645879</nits>
+            <value>0.129914530</value>
+            <nits>10.345000</nits>
         </point>
         <point>
-            <value>0.153543307</value>
-            <nits>12.931048</nits>
+            <value>0.146031746</value>
+            <nits>12.567000</nits>
         </point>
         <point>
-            <value>0.169291339</value>
-            <nits>16.029573</nits>
+            <value>0.162148962</value>
+            <nits>15.187000</nits>
         </point>
         <point>
-            <value>0.185039370</value>
-            <nits>19.494262</nits>
+            <value>0.178266178</value>
+            <nits>18.219000</nits>
         </point>
         <point>
-            <value>0.200787402</value>
-            <nits>23.331661</nits>
+            <value>0.194383394</value>
+            <nits>21.675000</nits>
         </point>
         <point>
-            <value>0.216535433</value>
-            <nits>27.547955</nits>
+            <value>0.210500611</value>
+            <nits>25.564000</nits>
         </point>
         <point>
-            <value>0.232283465</value>
-            <nits>32.148870</nits>
+            <value>0.226617827</value>
+            <nits>29.895000</nits>
         </point>
         <point>
-            <value>0.248031496</value>
-            <nits>37.139890</nits>
+            <value>0.242735043</value>
+            <nits>34.673000</nits>
         </point>
         <point>
-            <value>0.263779528</value>
-            <nits>42.526130</nits>
+            <value>0.258852259</value>
+            <nits>39.903000</nits>
         </point>
         <point>
-            <value>0.279527559</value>
-            <nits>48.312523</nits>
+            <value>0.274969475</value>
+            <nits>45.589000</nits>
         </point>
         <point>
-            <value>0.295275591</value>
-            <nits>54.503712</nits>
+            <value>0.291086691</value>
+            <nits>51.732000</nits>
         </point>
         <point>
-            <value>0.311023622</value>
-            <nits>61.104180</nits>
+            <value>0.307203907</value>
+            <nits>58.335000</nits>
         </point>
         <point>
-            <value>0.326771654</value>
-            <nits>68.118190</nits>
+            <value>0.323321123</value>
+            <nits>65.399000</nits>
         </point>
         <point>
-            <value>0.342519685</value>
-            <nits>75.549861</nits>
+            <value>0.339438339</value>
+            <nits>72.922000</nits>
         </point>
         <point>
-            <value>0.358267717</value>
-            <nits>83.403139</nits>
+            <value>0.355555556</value>
+            <nits>80.906000</nits>
         </point>
         <point>
-            <value>0.374015748</value>
-            <nits>91.681827</nits>
+            <value>0.371672772</value>
+            <nits>89.350000</nits>
         </point>
         <point>
-            <value>0.389763780</value>
-            <nits>100.389601</nits>
+            <value>0.387789988</value>
+            <nits>98.254000</nits>
         </point>
         <point>
-            <value>0.405511811</value>
-            <nits>109.530026</nits>
+            <value>0.403907204</value>
+            <nits>107.616000</nits>
         </point>
         <point>
-            <value>0.421259843</value>
-            <nits>119.106543</nits>
+            <value>0.420024420</value>
+            <nits>117.437000</nits>
         </point>
         <point>
-            <value>0.437007874</value>
-            <nits>129.122472</nits>
+            <value>0.436141636</value>
+            <nits>127.716000</nits>
         </point>
         <point>
-            <value>0.452755906</value>
-            <nits>139.581078</nits>
+            <value>0.452258852</value>
+            <nits>138.453000</nits>
         </point>
         <point>
-            <value>0.468503937</value>
-            <nits>150.485482</nits>
+            <value>0.468376068</value>
+            <nits>149.648000</nits>
         </point>
         <point>
-            <value>0.480314961</value>
-            <nits>158.958193</nits>
+            <value>0.484493284</value>
+            <nits>161.302000</nits>
         </point>
         <point>
-            <value>0.496062992</value>
-            <nits>170.650077</nits>
+            <value>0.500610501</value>
+            <nits>173.416000</nits>
         </point>
         <point>
-            <value>0.511811024</value>
-            <nits>182.795992</nits>
+            <value>0.516483516</value>
+            <nits>185.797000</nits>
         </point>
         <point>
-            <value>0.527559055</value>
-            <nits>195.398770</nits>
+            <value>0.532600733</value>
+            <nits>198.828000</nits>
         </point>
         <point>
-            <value>0.543307087</value>
-            <nits>208.461231</nits>
+            <value>0.548717949</value>
+            <nits>212.324000</nits>
         </point>
         <point>
-            <value>0.559055118</value>
-            <nits>221.986027</nits>
+            <value>0.564835165</value>
+            <nits>226.289000</nits>
         </point>
         <point>
-            <value>0.574803150</value>
-            <nits>235.975854</nits>
+            <value>0.580952381</value>
+            <nits>240.726000</nits>
         </point>
         <point>
-            <value>0.590551181</value>
-            <nits>250.433289</nits>
+            <value>0.597069597</value>
+            <nits>255.638000</nits>
         </point>
         <point>
-            <value>0.606299213</value>
-            <nits>265.360859</nits>
+            <value>0.613186813</value>
+            <nits>271.031000</nits>
         </point>
         <point>
-            <value>0.622047244</value>
-            <nits>280.761056</nits>
+            <value>0.629304029</value>
+            <nits>286.907000</nits>
         </point>
         <point>
-            <value>0.637795276</value>
-            <nits>296.636305</nits>
+            <value>0.645421245</value>
+            <nits>303.273000</nits>
         </point>
         <point>
-            <value>0.653543307</value>
-            <nits>312.988993</nits>
+            <value>0.661538462</value>
+            <nits>320.134000</nits>
         </point>
         <point>
-            <value>0.669291339</value>
-            <nits>329.821453</nits>
+            <value>0.677655678</value>
+            <nits>337.494000</nits>
         </point>
         <point>
-            <value>0.685039370</value>
-            <nits>347.135992</nits>
+            <value>0.693772894</value>
+            <nits>355.360000</nits>
         </point>
         <point>
-            <value>0.700787402</value>
-            <nits>364.934774</nits>
+            <value>0.709890110</value>
+            <nits>373.737000</nits>
         </point>
         <point>
-            <value>0.716535433</value>
-            <nits>383.220151</nits>
+            <value>0.726007326</value>
+            <nits>392.630000</nits>
         </point>
         <point>
-            <value>0.732283465</value>
-            <nits>401.994130</nits>
+            <value>0.742124542</value>
+            <nits>412.045000</nits>
         </point>
         <point>
-            <value>0.748031496</value>
-            <nits>421.258998</nits>
+            <value>0.758241758</value>
+            <nits>431.986000</nits>
         </point>
         <point>
-            <value>0.763779528</value>
-            <nits>441.016710</nits>
+            <value>0.774358974</value>
+            <nits>452.457000</nits>
         </point>
         <point>
-            <value>0.779527559</value>
-            <nits>461.269449</nits>
+            <value>0.790476190</value>
+            <nits>473.462000</nits>
         </point>
         <point>
-            <value>0.795275591</value>
-            <nits>482.019126</nits>
+            <value>0.806593407</value>
+            <nits>495.004000</nits>
         </point>
         <point>
-            <value>0.811023622</value>
-            <nits>503.267812</nits>
+            <value>0.822710623</value>
+            <nits>517.179000</nits>
         </point>
         <point>
-            <value>0.826771654</value>
-            <nits>525.017432</nits>
+            <value>0.838827839</value>
+            <nits>539.800000</nits>
         </point>
         <point>
-            <value>0.842519685</value>
-            <nits>547.269920</nits>
+            <value>0.854945055</value>
+            <nits>562.958000</nits>
         </point>
         <point>
-            <value>0.858267717</value>
-            <nits>570.027190</nits>
+            <value>0.871062271</value>
+            <nits>586.653000</nits>
         </point>
         <point>
-            <value>0.874015748</value>
-            <nits>593.291062</nits>
+            <value>0.887179487</value>
+            <nits>610.879000</nits>
         </point>
         <point>
-            <value>0.889763780</value>
-            <nits>617.063472</nits>
+            <value>0.903296703</value>
+            <nits>635.632000</nits>
         </point>
         <point>
-            <value>0.905511811</value>
-            <nits>641.346149</nits>
+            <value>0.919413919</value>
+            <nits>660.902000</nits>
         </point>
         <point>
-            <value>0.921259843</value>
-            <nits>666.141003</nits>
+            <value>0.935531136</value>
+            <nits>686.680000</nits>
         </point>
         <point>
-            <value>0.937007874</value>
-            <nits>691.449665</nits>
+            <value>0.951648352</value>
+            <nits>712.953000</nits>
         </point>
         <point>
-            <value>0.952755906</value>
-            <nits>717.273960</nits>
+            <value>0.967765568</value>
+            <nits>739.704000</nits>
         </point>
         <point>
-            <value>0.964566929</value>
-            <nits>736.981586</nits>
-        </point>
-        <point>
-            <value>0.984251969</value>
-            <nits>770.476315</nits>
+            <value>0.983882784</value>
+            <nits>766.915000</nits>
         </point>
         <point>
             <value>1.000000000</value>
-            <nits>797.857666</nits>
+            <nits>794.562000</nits>
         </point>
     </screenBrightnessMap>
-    <screenBrightnessDefault>0.445126862</screenBrightnessDefault>
+    <screenBrightnessDefault>0.4</screenBrightnessDefault>
     <highBrightnessMode enabled="true">
-        <transitionPoint>0.85</transitionPoint>
+        <transitionPoint>0.858364</transitionPoint>
         <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
         <minimumLux>10000</minimumLux>
         <timing>
@@ -284,6 +280,16 @@
             <timeMaxSecs>300</timeMaxSecs>
             <timeMinSecs>60</timeMinSecs>
         </timing>
+        <sdrHdrRatioMap>
+            <point>
+                <sdrNits>2.0</sdrNits>
+                <hdrRatio>8.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>567.94</sdrNits>
+                <hdrRatio>3.52</hdrRatio>
+            </point>
+        </sdrHdrRatioMap>
     </highBrightnessMode>
     <autoBrightness enabled="true">
         <brighteningLightDebounceMillis>1500</brighteningLightDebounceMillis>
@@ -292,186 +298,174 @@
             <map>
                 <point>
                     <first>0</first>
-                    <second>0.019674892</second>
+                    <second>0.0079517705</second>
                 </point>
                 <point>
                     <first>2</first>
-                    <second>0.10923963</second>
+                    <second>0.11375824</second>
                 </point>
                 <point>
                     <first>4</first>
-                    <second>0.15395378</second>
+                    <second>0.18208719</second>
                 </point>
                 <point>
                     <first>6</first>
-                    <second>0.17845263</second>
+                    <second>0.21602946</second>
                 </point>
                 <point>
                     <first>8</first>
-                    <second>0.20719333</second>
+                    <second>0.22698944</second>
                 </point>
                 <point>
                     <first>10</first>
-                    <second>0.22509345</second>
+                    <second>0.23726228</second>
                 </point>
                 <point>
                     <first>15</first>
-                    <second>0.25062823</second>
+                    <second>0.26779112</second>
                 </point>
                 <point>
                     <first>20</first>
-                    <second>0.27064815</second>
+                    <second>0.28666251</second>
                 </point>
                 <point>
                     <first>25</first>
-                    <second>0.28392568</second>
+                    <second>0.32683586</second>
                 </point>
                 <point>
                     <first>30</first>
-                    <second>0.29649562</second>
+                    <second>0.35377132</second>
                 </point>
                 <point>
                     <first>40</first>
-                    <second>0.30845514</second>
+                    <second>0.35769328</second>
                 </point>
                 <point>
                     <first>60</first>
-                    <second>0.33084577</second>
+                    <second>0.36347871</second>
                 </point>
                 <point>
                     <first>95</first>
-                    <second>0.3495437</second>
+                    <second>0.36538225</second>
                 </point>
                 <point>
                     <first>100</first>
-                    <second>0.3555145</second>
+                    <second>0.36727341</second>
                 </point>
                 <point>
                     <first>200</first>
-                    <second>0.37088054</second>
+                    <second>0.38199562</second>
                 </point>
                 <point>
                     <first>300</first>
-                    <second>0.38551834</second>
+                    <second>0.39085645</second>
                 </point>
                 <point>
                     <first>400</first>
-                    <second>0.3995179</second>
+                    <second>0.40788916</second>
                 </point>
                 <point>
                     <first>500</first>
-                    <second>0.41130224</second>
+                    <second>0.42411081</second>
                 </point>
                 <point>
                     <first>600</first>
-                    <second>0.42429155</second>
+                    <second>0.43962869</second>
                 </point>
                 <point>
                     <first>700</first>
-                    <second>0.43681934</second>
+                    <second>0.45452538</second>
                 </point>
                 <point>
                     <first>800</first>
-                    <second>0.44893044</second>
+                    <second>0.46887153</second>
                 </point>
                 <point>
                     <first>900</first>
-                    <second>0.45921248</second>
+                    <second>0.48272386</second>
                 </point>
                 <point>
                     <first>1000</first>
-                    <second>0.47064602</second>
+                    <second>0.49612778</second>
                 </point>
                 <point>
                     <first>1100</first>
-                    <second>0.4817407</second>
+                    <second>0.50912299</second>
                 </point>
                 <point>
                     <first>1200</first>
-                    <second>0.49254438</second>
+                    <second>0.52174504</second>
                 </point>
                 <point>
                     <first>1300</first>
-                    <second>0.50436974</second>
+                    <second>0.53402341</second>
                 </point>
                 <point>
                     <first>1400</first>
-                    <second>0.51460737</second>
+                    <second>0.54598196</second>
                 </point>
                 <point>
                     <first>1500</first>
-                    <second>0.5258388</second>
+                    <second>0.55764393</second>
                 </point>
                 <point>
                     <first>1600</first>
-                    <second>0.5367904</second>
+                    <second>0.56902821</second>
                 </point>
                 <point>
                     <first>1700</first>
-                    <second>0.5474806</second>
+                    <second>0.58015378</second>
                 </point>
                 <point>
                     <first>1800</first>
-                    <second>0.5590712</second>
+                    <second>0.59103591</second>
                 </point>
                 <point>
                     <first>1900</first>
-                    <second>0.57038033</second>
+                    <second>0.60168835</second>
                 </point>
                 <point>
                     <first>2000</first>
-                    <second>0.5825182</second>
-                </point>
-                <point>
-                    <first>2500</first>
-                    <second>0.6212801</second>
-                </point>
-                <point>
-                    <first>3000</first>
-                    <second>0.6573373</second>
-                </point>
-                <point>
-                    <first>3500</first>
-                    <second>0.6902756</second>
+                    <second>0.61212309</second>
                 </point>
                 <point>
                     <first>4000</first>
-                    <second>0.7231115</second>
+                    <second>0.76460199</second>
                 </point>
                 <point>
-                    <first>5000</first>
-                    <second>0.73723656</second>
-                </point>
-                <point>
-                    <first>6000</first>
-                    <second>0.75902516</second>
+                    <first>7000</first>
+                    <second>0.87331039</second>
                 </point>
                 <point>
                     <first>10000</first>
-                    <second>0.80862546</second>
+                    <second>0.97981219</second>
                 </point>
                 <point>
-                    <first>20000</first>
-                    <second>0.8444277</second>
+                    <first>11667</first>
+                    <second>1.0</second>
+                </point>
+                <point>
+                    <first>15000</first>
+                    <second>1.0</second>
                 </point>
                 <point>
                     <first>30000</first>
-                    <second>0.8784946</second>
-                </point>
-                <point>
-                    <first>50000</first>
-                    <second>0.9422557</second>
-                </point>
-                <point>
-                    <first>80000</first>
                     <second>1.0</second>
                 </point>
                 <point>
-                    <first>100000</first>
+                    <first>40000</first>
                     <second>1.0</second>
                 </point>
                 <point>
-                    <first>130000</first>
+                    <first>65000</first>
+                    <second>1.0</second>
+                </point>
+                <point>
+                    <first>90000</first>
+                    <second>1.0</second>
+                </point>
+                <point>
+                    <first>115000</first>
                     <second>1.0</second>
                 </point>
                 <point>
@@ -479,19 +473,15 @@
                     <second>1.0</second>
                 </point>
                 <point>
-                    <first>170000</first>
+                    <first>180000</first>
                     <second>1.0</second>
                 </point>
                 <point>
-                    <first>190000</first>
+                    <first>226500</first>
                     <second>1.0</second>
                 </point>
                 <point>
-                    <first>230000</first>
-                    <second>1.0</second>
-                </point>
-                <point>
-                    <first>270000</first>
+                    <first>273000</first>
                     <second>1.0</second>
                 </point>
             </map>
