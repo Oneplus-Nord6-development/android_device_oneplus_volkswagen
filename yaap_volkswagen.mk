@@ -10,10 +10,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from volkswagen device
 $(call inherit-product, device/oneplus/volkswagen/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common YAAP stuff.
+$(call inherit-product, vendor/yaap/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_volkswagen
+PRODUCT_NAME := yaap_volkswagen
 PRODUCT_DEVICE := volkswagen
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
