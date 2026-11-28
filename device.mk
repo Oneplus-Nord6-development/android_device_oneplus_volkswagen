@@ -30,6 +30,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/oplus_fp_input.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/oplus_fp_input.idc \
     $(LOCAL_PATH)/configs/idc/touchpanel.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/touchpanel.idc
 
+# OpenDelta
+PRODUCT_PACKAGES += volkswagenOpenDeltaOverlay
+
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay-yaap
