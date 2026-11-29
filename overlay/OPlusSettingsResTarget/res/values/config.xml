@@ -51,4 +51,7 @@
 
     <!-- sysfs node exposed by the OPlus charger driver -->
     <string name="config_bypassChargeSysfsPath" translatable="false">/sys/class/oplus_chg/common/plc</string>
+
+    <!-- Allow smaller display sizes -->
+    <fraction name="display_density_min_scale">70%</fraction>
 </resources>
