@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus Nord 6 (CPH2793_16.0.5.1200(EX01)).
+## are from OnePlus Nord 6 (CPH2793_17.0.0.100(EX01)).
 
 abl.img;AB
 aop.img;AB
