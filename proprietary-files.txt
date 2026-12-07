@@ -967,9 +967,7 @@ odm/firmware/tp/vw/vnd_touch_scene_config_main.xml
 odm/firmware/tp/vw/vnd_tp_fw_main.bin
 
 # Vibrator firmware
-odm/firmware/aw8697_haptic.bin
-odm/firmware/aw8697_haptic_170.bin
-odm/firmware/aw8697_haptic_170_soft.bin
+odm/firmware/aw8697_haptic_170.bin:odm/firmware/haptic_ram.bin
 
 # VPU firmware
 vendor/firmware/vpu30_2v.mbn

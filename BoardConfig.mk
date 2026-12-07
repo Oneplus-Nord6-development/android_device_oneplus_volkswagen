@@ -20,6 +20,8 @@ TARGET_SCREEN_DENSITY := 560
 
 # Kernel
 TARGET_KERNEL_ADDITIONAL_FLAGS += CONFIG_VOLKSWAGEN_DTB=y
+TARGET_KERNEL_EXT_MODULES += awinic/haptic_hv:kbuild
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(patsubst oplus_haptic.ko,aw_haptic_hv_v1_10.ko,$(BOARD_VENDOR_KERNEL_MODULES_LOAD))
 
 # Properties
 TARGET_ODM_PROP += $(DEVICE_PATH)/properties/odm.prop
