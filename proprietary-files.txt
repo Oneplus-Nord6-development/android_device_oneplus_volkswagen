@@ -11,7 +11,6 @@ odm/etc/acdbdata/up_ve_enpuv5_ha.eai
 odm/etc/acdbdata/up_ve_enpuv5_hh.eai
 
 # ADSP modules
-odm/lib/rfsa/adsp/libCalculator_skel.so
 odm/lib/rfsa/adsp/libQnnHtpV73.so
 odm/lib/rfsa/adsp/libQnnHtpV73Skel.so
 odm/lib/rfsa/adsp/libQnnSaver.so
@@ -161,17 +160,11 @@ odm/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin
 odm/etc/camera/cfr_bin/CFR_vwInMain.bin
 odm/etc/camera/cfr_bin/CFR_vwInWide.bin
 odm/etc/camera/cfr_bin/CFR_vwMain.bin
-odm/etc/camera/config/camera_third_party_feature_config.protobuf
-odm/etc/camera/config/camera_unit_config
-odm/etc/camera/config/camera_unit_feature_config.protobuf
 odm/etc/camera/config/oplus_camera_algo_switch_config
 odm/etc/camera/config/oplus_camera_algo_traversal_config.json
 odm/etc/camera/config/oplus_camera_aps_config
-odm/etc/camera/config/oplus_camera_config
 odm/etc/camera/config/oplus_camera_preview_decision_config.json
 odm/etc/camera/config/oplus_preview_decision_params.json
-odm/etc/camera/config/quick_visibility_white_list
-odm/etc/camera/config/video_beauty_default_config
 odm/etc/camera/config/vwInFront
 odm/etc/camera/config/vwInMain
 odm/etc/camera/config/vwInWide
@@ -243,7 +236,6 @@ odm/etc/camera/eis_camera.vcfg
 odm/etc/camera/fb_default
 odm/etc/camera/fdc_cl.cache
 odm/etc/camera/fdc_lite_cl.cache
-odm/etc/camera/fwk_config.json
 odm/etc/camera/main_inv_mapxy_33x25.bin
 odm/etc/camera/main_mapxy_33x25.bin
 odm/etc/camera/media_profiles.xml:odm/etc/media_profiles_V1_0.xml;TRYSRCFIRST
@@ -543,68 +535,9 @@ vendor/lib64/camera/camxfl300v2indices.bin
 vendor/lib64/camera/camxflcustom300indices.bin
 vendor/lib64/camera/chifdnodeconfig.bin
 vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin
-vendor/lib64/camera/com.qti.eeprom.gt24p128c2csli_imx766.so
-vendor/lib64/camera/com.qti.eeprom.gt24p128e2csli_s5kjn1.so
-vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so
-vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so
 vendor/lib64/camera/com.qti.ofe.profiledb.default.bin
-vendor/lib64/camera/com.qti.ois.bu63169gwz.so
-vendor/lib64/camera/com.qti.ois.dw9784.so
-vendor/lib64/camera/com.qti.sensor.imx362.so
-vendor/lib64/camera/com.qti.sensor.imx363.so
-vendor/lib64/camera/com.qti.sensor.imx376.so
-vendor/lib64/camera/com.qti.sensor.imx386.so
-vendor/lib64/camera/com.qti.sensor.imx476.so
-vendor/lib64/camera/com.qti.sensor.imx481.so
-vendor/lib64/camera/com.qti.sensor.imx519.so
-vendor/lib64/camera/com.qti.sensor.imx563.so
-vendor/lib64/camera/com.qti.sensor.imx576.so
-vendor/lib64/camera/com.qti.sensor.imx586.so
-vendor/lib64/camera/com.qti.sensor.imx588.so
-vendor/lib64/camera/com.qti.sensor.imx686.so
-vendor/lib64/camera/com.qti.sensor.imx688.so
-vendor/lib64/camera/com.qti.sensor.imx766.so
-vendor/lib64/camera/com.qti.sensor.imx858.so
-vendor/lib64/camera/com.qti.sensor.imx888.so
-vendor/lib64/camera/com.qti.sensor.max7366_6dof.so
-vendor/lib64/camera/com.qti.sensor.max7366_eyetrack.so
-vendor/lib64/camera/com.qti.sensor.max7366_ov6211.so
-vendor/lib64/camera/com.qti.sensor.max7366_ov9282.so
-vendor/lib64/camera/com.qti.sensor.ov13855.so
-vendor/lib64/camera/com.qti.sensor.ov32c4c.so
-vendor/lib64/camera/com.qti.sensor.ov64b40.so
-vendor/lib64/camera/com.qti.sensor.ov7251.so
-vendor/lib64/camera/com.qti.sensor.s5k2l7.so
-vendor/lib64/camera/com.qti.sensor.s5k2x5sp.so
-vendor/lib64/camera/com.qti.sensor.s5k33dxx.so
-vendor/lib64/camera/com.qti.sensor.s5k3m5.so
-vendor/lib64/camera/com.qti.sensor.s5k3p9.so
-vendor/lib64/camera/com.qti.sensor.s5k4h7.so
-vendor/lib64/camera/com.qti.sensor.s5k5e9yu05.so
-vendor/lib64/camera/com.qti.sensor.s5k5e9yx04.so
-vendor/lib64/camera/com.qti.sensor.s5khp1s.so
-vendor/lib64/camera/com.qti.sensor.s5kjd1sp.so
-vendor/lib64/camera/com.qti.sensor.s5kjn1.so
-vendor/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin
-vendor/lib64/camera/com.qti.sensormodule.qtech_imx858.bin
-vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn1.bin
-vendor/lib64/camera/com.qti.sensormodule.qti_tpg0.bin
-vendor/lib64/camera/com.qti.sensormodule.qti_tpg1.bin
-vendor/lib64/camera/com.qti.sensormodule.qti_tpg2.bin
-vendor/lib64/camera/com.qti.sensormodule.shinetech_imx688_rear.bin
-vendor/lib64/camera/com.qti.sensormodule.shinetech_ov32c4c.bin
-vendor/lib64/camera/com.qti.sensormodule.sony_imx888.bin
-vendor/lib64/camera/com.qti.sensormodule.sunny_s5k33dxx.bin
-vendor/lib64/camera/com.qti.sensormodule.sunny_s5k33dxx_front.bin
 vendor/lib64/camera/com.qti.sensorsocmap.socid_map.bin
 vendor/lib64/camera/com.qti.tuned.default.sun.bin
-vendor/lib64/camera/com.qti.tuned.qtech_imx766.sun.bin
-vendor/lib64/camera/com.qti.tuned.qtech_imx858.sun.bin
-vendor/lib64/camera/com.qti.tuned.qtech_s5kjn1.sun.bin
-vendor/lib64/camera/com.qti.tuned.shinetech_imx688_rear.sun.bin
-vendor/lib64/camera/com.qti.tuned.shinetech_ov32c.sun.bin
-vendor/lib64/camera/com.qti.tuned.sony_imx888.sun.bin
-vendor/lib64/camera/com.qti.tuned.tpg.sun.bin
 vendor/lib64/camera/dodgefront_3.pb
 vendor/lib64/camera/fdconfigoffline.bin
 vendor/lib64/camera/fdconfigpreview.bin
@@ -801,7 +734,6 @@ vendor/firmware/CAMERA_ICP_1.b20
 vendor/firmware/CAMERA_ICP_1.elf
 vendor/firmware/CAMERA_ICP_1.mbn
 vendor/firmware/CAMERA_ICP_1.mdt
-vendor/firmware/CAMERA_ICP_170.elf
 
 # Charger firmware
 odm/firmware/fastchg/24885/charging_hyper_mode_config.txt
@@ -820,16 +752,8 @@ odm/etc/display/qdcm_calib_data_AA610_P_3_A0034_dsc_video_mode_panel.json
 
 # Display configurations
 my_product/vendor/etc/display_apollo_list_AA610_P_3_A0034_dsc_video_mode_panel.xml:vendor/etc/display_apollo_list_AA610_P_3_A0034_dsc_cmd_mode_panel.xml
-odm/etc/PanelChaplin/3D-Lut_Center_P3.txt
-odm/etc/PanelChaplin/3D-Lut_Center_sRGB.txt
-odm/etc/PanelChaplin/3D-Lut_Enhance_P3.txt
-odm/etc/PanelChaplin/3D-Lut_Enhance_sRGB.txt
 odm/etc/PanelChaplin/3D-Lut_LTM_P3.txt
 odm/etc/PanelChaplin/3D-Lut_LTM_sRGB.txt
-odm/etc/PanelChaplin/3D-Lut_Stand_P3.txt
-odm/etc/PanelChaplin/3D-Lut_Stand_sRGB.txt
-odm/etc/PanelChaplin/3D-Lut_StandardMode_P3.txt
-odm/etc/PanelChaplin/3D-Lut_StandardMode_sRGB.txt
 odm/etc/PanelChaplin/AA610_P_3_A0034_dsc_video_mode_panel_1_100nit.odf
 odm/etc/PanelChaplin/AA610_P_3_A0034_dsc_video_mode_panel_1_2nit.odf
 odm/etc/PanelChaplin/AA610_P_3_A0034_dsc_video_mode_panel_1_max.odf
@@ -856,9 +780,6 @@ odm/etc/PanelChaplin/AA610_P_3_A0034_dsc_video_mode_panel_Vivid_100nits_pGC.txt
 odm/etc/PanelChaplin/AA610_P_3_A0034_dsc_video_mode_panel_Vivid_2nits_pGC.txt
 odm/etc/PanelChaplin/AA610_P_3_A0034_dsc_video_mode_panel_Vivid_pGC.txt
 odm/etc/PanelChaplin/AA610_P_3_A0034_dsc_video_mode_panel_game_color_enhance_HS
-odm/etc/PanelChaplin/AdjustValue
-odm/etc/PanelChaplin/Lut3D_311
-odm/etc/PanelChaplin/Lut3D_312
 odm/etc/PanelChaplin/panelchaplin
 odm/etc/sdm_display_resolution_extn.xml:vendor/etc/display/sdm_display_resolution_extn.xml;TRYSRCFIRST
 vendor/etc/ltm_config_AA610_P_3_A0034_dsc_video_mode_panel.xml
@@ -932,18 +853,10 @@ odm/firmware/uff_spi.mdt
 odm/etc/horae/horae_target.conf
 
 # Graphics (Adreno firmware)
-vendor/firmware/gen70900_aqe.fw
-vendor/firmware/gen70900_sqe.fw
-vendor/firmware/gen70900_zap.mbn
-vendor/firmware/gen70e00_sqe.fw
-vendor/firmware/gen70e00_zap.mbn
-vendor/firmware/gen71700_gmu.bin
 vendor/firmware/gen80000_aqe.fw
-vendor/firmware/gen80000_gmu.bin
 vendor/firmware/gen80000_sqe.fw
 vendor/firmware/gen80000_zap.mbn
 vendor/firmware/gen80600_gmu.bin
-vendor/firmware/gmu_gen70900.bin
 
 # Neural networks
 odm/lib64/aiframe/cdsp/signed/libQnnHtpV73Skel.so;MODULE_SUFFIX=.aiframe_signed
@@ -959,14 +872,12 @@ odm/lib64/libQnnCpu.so
 odm/lib64/libQnnGpu.so
 odm/lib64/libQnnHtp.so
 odm/lib64/libQnnHtpPrepare.so
-odm/lib64/libQnnHtpV73CalculatorStub.so
 odm/lib64/libQnnHtpV73Stub.so
 odm/lib64/libQnnSaver.so
 odm/lib64/libQnnSystem.so
 odm/lib64/libaiboost.so
 odm/lib64/libaiboost_llm.so
 odm/lib64/libaiboost_qnn_external_delegate_te.so;FIX_SONAME
-odm/lib64/libaiboost_sydet.so
 odm/lib64/libaiboost_te.so;FIX_SONAME
 
 # NFC firmware
@@ -997,7 +908,6 @@ odm/etc/sensor/config/oplus_gyro_cal_0.json
 odm/etc/sensor/config/oplus_mag_fusion_v2.json
 odm/etc/sensor/config/oplus_pedometer_minute.json
 odm/etc/sensor/config/oplus_rotv.json
-odm/etc/sensor/config/vw_qrd_ois_system.json
 odm/etc/sensor/sensor_config.json
 vendor/etc/sensors/config/bonito_bu52053nvx_0.json
 vendor/etc/sensors/config/bonito_ccd_base.json
@@ -1063,11 +973,6 @@ odm/firmware/aw8697_haptic_170_soft.bin
 
 # VPU firmware
 vendor/firmware/vpu30_2v.mbn
-vendor/firmware/vpu30_2v_unsigned.mbn
-vendor/firmware/vpu33_4v.mbn
-vendor/firmware/vpu33_4v_unsigned.mbn
-vendor/firmware/vpu35_4v.mbn
-vendor/firmware/vpu35_4v_unsigned.mbn
 
 # WiFi
 odm/etc/wifi/bin_version
@@ -1076,11 +981,9 @@ odm/etc/wifi/cnss_diag.conf
 odm/etc/wifi/peach/regdb.bin
 odm/etc/wifi/peach/regdb_version
 odm/etc/wifi/qms_log_config
-odm/etc/wifi/sar-vendor-cmd.xml
 odm/etc/wifi/wcn7750/bdwlan.b0e
 odm/etc/wifi/wcn7750/bdwlan.b0i
 odm/etc/wifi/wcn7750/regdb.bin
-odm/etc/wifi/wifisar.cfg
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
 
 # vi:ft=conf
